@@ -1,0 +1,4 @@
+﻿concurrency,requests,success,failed,wall_s,ttft_avg_s,ttft_p50_s,ttft_p95_s,latency_avg_s,tokens_total,per_req_tokens_avg,per_req_toks_s_avg,aggregate_toks_s
+1,8,8,0,4.143,0.019,0.018,0.02,0.518,584,73,140.99,140.95
+8,8,8,0,0.572,0.055,0.059,0.062,0.559,574,71.8,128.37,1003.23
+16,16,16,0,0.649,0.073,0.069,0.1,0.623,1148,71.8,115.17,1769.41
