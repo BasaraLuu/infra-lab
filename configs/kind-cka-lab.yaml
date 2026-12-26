@@ -1,0 +1,9 @@
+# Three-node kind cluster used for the Kubernetes basics lab.
+# The lab used the mirrored node image because Docker Hub pulls timed out.
+# The image tag must match the kind version you install.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+  - role: worker
+  - role: worker
